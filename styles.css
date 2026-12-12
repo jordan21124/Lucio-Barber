@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #080808;
+}
+
+.navbar h2 {
+    letter-spacing: 2px;
+}
+
+.navbar span,
+.inicio span {
+    color: #c69b52;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #c69b52;
+}
+
+.inicio {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.subtitulo {
+    color: #c69b52;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.inicio h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #c69b52;
+    color: #111;
+    padding: 14px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.boton:hover {
+    background-color: #e0b86e;
+}
+
+.seccion {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.seccion h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: #202020;
+    border: 1px solid #393939;
+    padding: 35px 25px;
+    width: 280px;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    color: #c69b52;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    margin-bottom: 20px;
+    color: #cccccc;
+}
+
+.tarjeta strong {
+    font-size: 22px;
+}
+
+.horarios {
+    background-color: #1b1b1b;
+}
+
+.horarios p:not(.subtitulo) {
+    margin: 12px;
+}
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #999;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    .seccion {
+        padding: 50px 20px;
+    }
+}
